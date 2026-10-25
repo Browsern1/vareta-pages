@@ -11,7 +11,7 @@
     <main>
       <header>
         <h1>Personvernerklæring for Vareta</h1>
-        <p>Sist oppdatert: <time datetime="2026-10-23">23. oktober 2026</time></p>
+        <p>Sist oppdatert: <time datetime="2026-10-25">25. oktober 2026</time></p>
       </header>
 
       <section>
@@ -19,28 +19,29 @@
         <p>
           Vareta hjelper deg å holde oversikt over mat du vil huske å bruke. Privat matlager
           fungerer uten konto og lagres lokalt på iPhone. Appen har ingen reklame, sporing,
-          analyseverktøy eller egen server. Private varer lastes ikke automatisk opp til en
-          husstand. Kamerabilder lastes ikke opp.
+          analyseverktøy eller egen server. Private varer flyttes ikke automatisk til et delt
+          lager. Kamerabilder lastes ikke opp.
         </p>
         <p>
-          Denne erklæringen dekker den lokale versjonen 1.1, 1.2-betaen og tidligere betaer der
-          valgfri husstandsdeling gjennom iCloud er aktivert. Hver deltaker bruker sin egen
-          iCloud-konto. Husstandsdeling er fortsatt eksperimentell; full kontroll på flere fysiske
-          iPhoner gjenstår.
-          Du kan fortsette med privat matlager uten å velge deling.
+          Denne erklæringen dekker den lokale versjonen 1.1 og 1.2-betaen, inkludert
+          testkandidaten 1.2 (31) med valgfri deling per sted gjennom Apples CloudKit/iCloud.
+          Hver deltaker bruker sin egen iCloud-konto. Delingen er fortsatt eksperimentell;
+          full kontroll på flere fysiske iPhoner gjenstår. Du kan fortsette med privat matlager
+          uten å velge deling.
         </p>
         <p>
-          <strong>Testkandidaten for privat bruk, 23. oktober 2026:</strong>
-          All deling er midlertidig satt på pause. Delte lagre og invitasjoner er utilgjengelige.
-          Appen starter ikke deling, synkronisering av delte data, aksept av invitasjoner eller
-          automatisk tilkobling til delte lagre. Privat matlager og privat Beredskap kan brukes
-          som vanlig. Delt Beredskap er fortsatt sperret.
+          <strong>Testkandidaten 1.2 (31), 25. oktober 2026:</strong>
+          Deling kan brukes igjen etter et nytt uttrykkelig valg i appen. Et samtykke fra før
+          pausen starter ikke automatisk tilkobling eller innsending av ventende endringer.
+          Privat matlager og privat Beredskap kan brukes som vanlig. Delt Beredskap er
+          fortsatt sperret.
         </p>
         <p>
-          Pausen sletter ikke lagrede tilkoblinger, samtykke, lokale kopier av delte data eller
-          endringer som venter på synkronisering. Eksisterende delte data hos Apple og kopier hos
-          andre medlemmer beholdes. Pausen avslutter ikke medlemskap eller deling i iCloud.
-          Beskrivelsen av deling nedenfor gjelder tidligere betaer der deling er aktivert.
+          I build 30 er deling fortsatt satt på pause. Pausen slettet ikke lagrede tilkoblinger,
+          samtykke, lokale kopier eller ventende endringer, og avsluttet ikke medlemskap i iCloud.
+          Disse opplysningene og eksisterende delte data hos Apple og andre medlemmer beholdes
+          ved oppgradering. Eldre fellesdelinger kan fortsatt omfatte flere steder, som forklart
+          nedenfor.
         </p>
         <p>
           Behandlingsansvarlig for Vareta er <strong>Ole Martin Amundsen</strong>, Norge. Du kan
@@ -97,9 +98,9 @@
           beskrevet nedenfor.
         </p>
         <p>
-          I betaer med vanlig husstandsdeling aktivert lagres også valgt matlager, lokale stedikoner og et valg om
+          Når deling brukes, lagres også valgt matlager, lokale stedikoner og et valg om
           fortsatt iCloud-tilkobling på denne iPhonen. Tekniske identifikatorer knytter valgene til
-          riktig husstand og sted. Ikonvalg synkroniseres ikke til andre medlemmer. Beredskapsvisningen
+          riktig deling og sted. Personlige ikonvalg synkroniseres ikke til andre medlemmer. Beredskapsvisningen
           bruker varene og mengdene i det valgte matlageret; den oppretter ikke en egen lagret kopi av
           varene, et nytt nettregister eller en ny analysetjeneste.
         </p>
@@ -131,41 +132,83 @@
       </section>
 
       <section>
-        <h2>Deling i tidligere betaer der funksjonen er aktivert</h2>
+        <h2>Valgfri deling per sted</h2>
         <p>
-          Når du aktivt velger husstandsdeling og godkjenner informasjonen i appen, brukes Apples
-          CloudKit til et felles matlager. Delte varer lagres i eierens private iCloud-database og
-          blir tilgjengelige for inviterte medlemmer gjennom Apples deling. Dette er ikke en
-          offentlig database. Å opprette eller bli med i en husstand deler ingen eksisterende
-          private varer.
+          Når du uttrykkelig velger å dele et sted, brukes Apples CloudKit/iCloud til et felles
+          matlager for akkurat dette stedet. Inviterte medlemmer kan se og endre stedets lager
+          innenfor sin rolle. En ny invitasjon til Hytta gir ikke tilgang til Hjemme eller andre
+          separate steder. Samme person kan ha forskjellige roller på forskjellige steder.
+          Varene lagres i eierens private iCloud-database og gjøres tilgjengelige gjennom Apples
+          deling, ikke i en offentlig database.
         </p>
         <p>
-          I betaer med vanlig husstandsdeling aktivert kan appen huske en vellykket tilkobling du selv har valgt og
-          forsøke å koble til igjen når appen åpnes. Tilgangen kontrolleres på nytt før delt
-          innhold vises. Et nytt felles matlager velges etter tilkobling, men et uttrykkelig valg
-          av privat matlager respekteres. Når du kobler fra på denne iPhonen eller slår av deling,
-          slås automatisk tilkobling av. Dette endrer ikke medlemskapet i iCloud.
+          <strong>Eldre fellesdelinger kan omfatte flere steder.</strong> Eksisterende medlemmer
+          kan fortsatt koble til disse etter tilgangskontroll og se stedene som allerede inngår
+          i delingen. De blir ikke automatisk avgrenset til ett sted eller delt opp. Appen sender
+          eller godtar ikke nye invitasjoner til slike eldre delinger. Eieren kan velge å stoppe
+          hele den eldre delingen etter en egen bekreftelse. En eventuell oppdeling krever også
+          et uttrykkelig valg; tidligere medlemmer inviteres ikke automatisk til nye steder.
         </p>
         <p>
-          Det delte matlageret kan inneholde stedets navn, varenavn, kategori, oppbevaring, mengde
-          og enhet, pakningsdato med kontrollstatus og kilde, samt tidspunkt for registrering,
+          Det som deles, kan være stedets navn og type, varenavn, kategori, oppbevaring, mengde,
+          enhet, holdbarhetsdato med kontrollstatus og kilde, samt tidspunkt for registrering,
           endring, åpning, frysing, tining, bruk og kasting. Tekniske identifikatorer knytter
-          husstand, steder, varer og endringer sammen. iCloud-identitet og medlemsrettigheter
-          brukes for å kontrollere tilgang. Produktkoder, private notater, kamerabilder og
-          innstillinger for varsler inngår ikke i delingen.
+          opplysningene til riktig sted, pakning og endring. Produktkoder, private notater,
+          kamerabilder og personlige varslingsvalg inngår ikke i den delte lagerposten.
+          Vann, utstyrsstatus, personantall og matplan i privat Beredskap deles heller ikke.
+          En matvare i et delt Beredskapslager er en vanlig delt lagerpost; dette åpner ikke
+          den sperrede Beredskapsoversikten.
         </p>
         <p>
-          Inviterte medlemmer kan se og endre det felles matlageret. Utvikleren får ikke generell
-          tilgang til innholdet i andres private eller delte CloudKit-databaser gjennom
-          utviklerkontoen. Dersom utvikleren selv inviteres til en husstand, får vedkommende samme
-          innsyn som andre inviterte medlemmer. Support og TestFlight behandles separat nedenfor.
+          Medlemslisten viser navnet Apple gjør tilgjengelig, rolle og invitasjonsstatus.
+          iCloud-identitet og medlemsrettigheter brukes til tilgangskontroll og administrasjon
+          av akkurat den delingen. Eier og administrator kan administrere tilgang innenfor
+          appens og Apples tillatte rettigheter; et vanlig medlem kan ikke administrere andres
+          tilgang i Vareta. Opplysningene sendes ikke til en ny analyse- eller AI-tjeneste og
+          brukes ikke til en separat kontaktliste hos utvikleren. Antall appmedlemmer bestemmer
+          ikke personantallet i privat Beredskap.
         </p>
         <p>
-          Enheten kan lagre en lokal kopi av den delte oversikten og uavklarte endringer for
-          gjenoppretting. En endring som venter på synkronisering, er ikke bekreftet hos de andre
-          medlemmene. Frakoblede enheter kan beholde tidligere nedlastede opplysninger. Fjerning av
-          tilgang gjør ikke allerede viste opplysninger eller eksterne kopier usett. Apple
-          behandler iCloud-tjenesten etter sine vilkår og personvernregler.
+          Å bli medlem av et sted deler ikke dine private varer. Hvis du selv velger å dele et
+          privat sted og bekrefter overføringen, kan varer og relevant lagerhistorikk fra det
+          valgte stedet overføres til iCloud-delingen. Andre private steder berøres ikke.
+          Appen beholder lokale gjenopprettingsopplysninger mens overføringen kontrolleres.
+          Også fullførte overføringsopplysninger kan beholdes for gjenoppretting og inneholde
+          opprinnelige pakningsopplysninger, notater og produktkode uten at notater og produktkode
+          deles. Uavklarte overføringer må avklares før privat lager kan slettes. Disse lokale
+          postene kan inngå i enhetens Apple-sikkerhetskopi.
+        </p>
+        <p>
+          Etter pausen må du velge å koble til på nytt. Først etter en vellykket uttrykkelig
+          tilkobling kan appen huske valget lokalt, forsøke automatisk tilkobling senere og
+          gjenoppta synkronisering av ventende endringer. Valget inneholder ikke lagerinnhold
+          eller påloggingsopplysninger og gir ikke i seg selv tilgang. iCloud-konto og rettigheter
+          kontrolleres på nytt før delt innhold åpnes. Et uttrykkelig valg av privat matlager
+          respekteres. Når du kobler fra på denne iPhonen eller slår av deling, slås automatisk
+          tilkobling av. Dette endrer ikke medlemskapet i iCloud.
+        </p>
+        <p>
+          Enheten kan lagre beskyttede tilkoblingsopplysninger, lokale delte oversikter og
+          uavklarte endringer separat per deling og sted. En eldre fellesdeling kan fortsatt
+          inneholde flere steder. En endring som venter på synkronisering, er ikke bekreftet hos
+          andre medlemmer. Uten nett kan oppdatering og tilgangskontroll måtte vente.
+          Ved bekreftet tilbakekalling skjules stedets delte innhold og den lokale delte
+          mellomlagringen ryddes. Frakoblede enheter kan ikke vite at tilgangen er tilbakekalt
+          før dette kan kontrolleres hos Apple. Allerede viste opplysninger eller eksterne
+          kopier kan ikke gjøres usett.
+        </p>
+        <p>
+          Når eieren velger å stoppe deling, ber Vareta Apple om å avslutte delingen uten å be
+          om sletting av eierens matvarer. Ved oppdeling av eldre deling ber appen heller ikke
+          om sletting av det opprinnelige lageret. Oppførselen på fysiske iPhoner, inkludert
+          at eierens data bevares, gjenstår å kontrollere i denne betaen. Frakobling og sletting
+          av lokale private data er ikke fjernsletting av iCloud-lageret eller andres kopier.
+        </p>
+        <p>
+          Utvikleren får ikke generell tilgang til innholdet i andres private eller delte
+          CloudKit-databaser gjennom utviklerkontoen. Dersom utvikleren selv inviteres til et
+          sted, gjelder den tildelte medlemsrollen på stedet. Support og TestFlight behandles
+          separat nedenfor. Apple behandler iCloud-tjenesten etter sine vilkår og personvernregler.
         </p>
       </section>
 
@@ -311,7 +354,7 @@
             Husstandens iCloud-data, tilkoblingsopplysninger og uavklart deling beholdes.
           </li>
           <li>
-            I betaer med vanlig husstandsdeling aktivert fjernes også lagret valg av matlager og lokale stedikoner ved sletting av private
+            Når deling er aktivert, fjernes også lagret valg av matlager og lokale stedikoner ved sletting av private
             varer og innstillinger. Vanlig frakobling beholder disse lokale visningsvalgene for
             senere tilkobling. Et beholdt valg gir aldri tilgang til husstanden alene.
             Valget om fortsatt iCloud-tilkobling beholdes etter sletting av private data. Velg
