@@ -11,7 +11,7 @@
     <main>
       <header>
         <h1>Personvernerklæring for Vareta</h1>
-        <p>Sist oppdatert: <time datetime="2026-10-25">25. oktober 2026</time></p>
+        <p>Sist oppdatert: <time datetime="2026-11-21">21. november 2026</time></p>
       </header>
 
       <section>
@@ -23,25 +23,9 @@
           lager. Kamerabilder lastes ikke opp.
         </p>
         <p>
-          Denne erklæringen dekker den lokale versjonen 1.1 og 1.2-betaen, inkludert
-          testkandidaten 1.2 (31) med valgfri deling per sted gjennom Apples CloudKit/iCloud.
-          Hver deltaker bruker sin egen iCloud-konto. Delingen er fortsatt eksperimentell;
-          full kontroll på flere fysiske iPhoner gjenstår. Du kan fortsette med privat matlager
-          uten å velge deling.
-        </p>
-        <p>
-          <strong>Testkandidaten 1.2 (31), 25. oktober 2026:</strong>
-          Deling kan brukes igjen etter et nytt uttrykkelig valg i appen. Et samtykke fra før
-          pausen starter ikke automatisk tilkobling eller innsending av ventende endringer.
-          Privat matlager og privat Beredskap kan brukes som vanlig. Delt Beredskap er
-          fortsatt sperret.
-        </p>
-        <p>
-          I build 30 er deling fortsatt satt på pause. Pausen slettet ikke lagrede tilkoblinger,
-          samtykke, lokale kopier eller ventende endringer, og avsluttet ikke medlemskap i iCloud.
-          Disse opplysningene og eksisterende delte data hos Apple og andre medlemmer beholdes
-          ved oppgradering. Eldre fellesdelinger kan fortsatt omfatte flere steder, som forklart
-          nedenfor.
+          I Vareta 1.2 kan du registrere varer manuelt, skanne en pakning eller lese en kvittering på iPhonen.
+          Du velger selv om du vil bruke produktregisteret Open Food Facts, tillate varsler eller dele et sted.
+          Hver deltaker bruker sin egen iCloud-konto til deling. Privat bruk krever ingen Vareta-konto.
         </p>
         <p>
           Behandlingsansvarlig for Vareta er <strong>Ole Martin Amundsen</strong>, Norge. Du kan
@@ -109,7 +93,7 @@
       <section>
         <h2>Privat Beredskap</h2>
         <p>
-          I den integrerte 1.2-betaen kan du registrere antall personer lageret skal dekke,
+          I privat Beredskap kan du registrere antall personer lageret skal dekke,
           egne matmål, vannmengder, generelle kontrollpunkter for utstyr og planer, samt
           tidspunkt for gjennomgang. Dette lagres lokalt i appens beskyttede område og
           brukes til beredskapsoversikten. Matvarer lenkes til de opprinnelige postene i
@@ -124,7 +108,7 @@
         </p>
         <p>
           Disse opplysningene sendes ikke til utvikleren, Open Food Facts eller en ny
-          nettjeneste. Delt Beredskap er ikke aktivert i denne testkandidaten.
+          nettjeneste. Delt Beredskap er utilgjengelig for delte steder.
           Aktivering av privat Beredskap aktiverer heller
           ikke systemvarsler eller nye nett-/delingsvalg. Ikke legg inn medisinnavn,
           diagnoser, bankopplysninger eller detaljert plassering av verdier.
@@ -179,7 +163,7 @@
           postene kan inngå i enhetens Apple-sikkerhetskopi.
         </p>
         <p>
-          Etter pausen må du velge å koble til på nytt. Først etter en vellykket uttrykkelig
+          Ved gjenopptak av en tidligere pauset deling må du velge å koble til på nytt. Først etter en vellykket uttrykkelig
           tilkobling kan appen huske valget lokalt, forsøke automatisk tilkobling senere og
           gjenoppta synkronisering av ventende endringer. Valget inneholder ikke lagerinnhold
           eller påloggingsopplysninger og gir ikke i seg selv tilgang. iCloud-konto og rettigheter
@@ -200,8 +184,8 @@
         <p>
           Når eieren velger å stoppe deling, ber Vareta Apple om å avslutte delingen uten å be
           om sletting av eierens matvarer. Ved oppdeling av eldre deling ber appen heller ikke
-          om sletting av det opprinnelige lageret. Oppførselen på fysiske iPhoner, inkludert
-          at eierens data bevares, gjenstår å kontrollere i denne betaen. Frakobling og sletting
+          om sletting av det opprinnelige lageret. En deltaker kan forlate delingen. Ved tilbakekalling får
+          frakoblede enheter ny tilgangsstatus når de igjen kan kontakte iCloud. Frakobling og sletting
           av lokale private data er ikke fjernsletting av iCloud-lageret eller andres kopier.
         </p>
         <p>
@@ -215,25 +199,40 @@
       <section>
         <h2>Kamera og skanning</h2>
         <p>
-          Kameraet brukes bare når du velger å skanne en strekkode eller datomerking.
+          Kameraet brukes når du velger å skanne produktkode eller datomerking på en pakning.
           Apple-teknologi på enheten tolker kode og tekst. Rå kamerabilder og videorammer arkiveres
           ikke av Vareta og lastes ikke opp. Bare opplysninger du ser og bekrefter i appen, kan
           lagres i matlageret.
         </p>
         <p>
-          Du kan alltid registrere en vare manuelt uten å gi kameratilgang. Et skanneforslag er
-          ikke en bekreftet pakningsdato før du har kontrollert det. Anslåtte og kvitteringsbaserte
-          datoer forblir anslag, også etter at du har sett dem. Deling endrer ikke dette.
+          Du kan registrere en vare manuelt uten å gi kameratilgang. En støttet GS1-kode kan inneholde både
+          produktnummer og dato. Kontroller forslaget mot den aktuelle pakningen. Hver pakning har sin egen dato.
+          Hvis du velger lokal skannertilpasning, lagres små tellere for hvordan datomerking og tall står
+          i forhold til hverandre. Profilen gjelder i opptil 90 dager og kan nullstilles i Innstillinger.
+          Profilen inneholder ingen koder, navn, datoer, bilder eller avlest tekst.
         </p>
       </section>
 
       <section>
-        <h2>Valgfritt produktnavn fra strekkode</h2>
+        <h2>Kvitteringer</h2>
+        <p>
+          Når du velger et bilde eller en PDF fra Filer, leser Vareta teksten på iPhonen. En fil du har i skyen, kan først måtte lastes ned av filtilbyderen. Du ser over navn, mengde og sted og velger hvilke linjer du vil lagre. En vare uten kjent pakningsdato beholder ukjent holdbarhet.
+        </p>
+        <p>
+          Etter bekreftelse beholder Vareta de valgte varene og små importmerker lokalt for å oppdage et nytt forsøk på samme import. Lagres en vare på et delt sted, kan medlemmene se valgte vareopplysninger der. Vareta sender verken hele kvitteringen, betalingslinjer eller de øvrige kjøpene til delingen eller produktregisteret. Appen arkiverer ikke bildet, PDF-en eller den rå kvitteringsteksten. Originalfilen blir der du har den.
+        </p>
+      </section>
+
+      <section>
+        <h2>Valgfritt produktnavn fra produktkode</h2>
         <p>
           «Finn produktnavn på nett» er av som standard. Hvis du slår det på, kan Vareta sende
           produktkoden til Open Food Facts for å foreslå navn, merke og pakningsstørrelse.
           Tjenesten mottar også forbindelsens IP-adresse, tidspunkt og tekniske
-          forespørselsopplysninger, blant annet appnavn og versjon. Kamerabilder, datomerking,
+          forespørselsopplysninger, blant annet appnavn og versjon. Ved mislykkede oppslag kan tjenesten
+          registrere produktkoden i forespørselen sammen med IP-adresse, svarstatus og tekniske opplysninger
+          om appen i en sikkerhetslogg. Open Food Facts bruker slike logger til drift og sikkerhet.
+          Kamerabilder, kvitteringer, datomerking,
           matlager, private notater og husstandsidentitet sendes ikke dit. Det kreves ingen
           butikkonto eller Open Food Facts-konto. Navn kan være feil eller mangle, og datoen
           skal alltid kontrolleres mot pakningen.
@@ -259,8 +258,7 @@
           <a href="mailto:privacy@openfoodfacts.org">privacy@openfoodfacts.org</a>.
         </p>
         <p>
-          Produktopplysninger mellomlagres på iPhone i opptil ett døgn. «Ikke funnet» lagres i
-          opptil 15 minutter. Bufferen er begrenset til 32 oppslag og 64 KiB. Varenavn du allerede
+          Et navnetreff kan brukes på nytt på iPhone i opptil ett døgn. Et oppslag uten treff kan brukes på nytt i opptil 15 minutter. Bufferen er begrenset til 32 oppslag og 64 KiB. Varenavn du allerede
           har lagret i matlageret, beholdes når funksjonen slås av. Kilde:
           <a href="https://world.openfoodfacts.org/">Open Food Facts</a>, database under
           <a href="https://opendatacommons.org/licenses/odbl/1-0/">ODbL</a> og enkeltinnhold under
@@ -307,7 +305,7 @@
         </p>
         <p>
           Vi bruker tilgjengelige TestFlight-opplysninger bare for å finne feil og forbedre betaen.
-          For vår behandling er grunnlaget personvernforordningen artikkel 6 nr. 1 bokstav f: vår berettigede interesse i å finne feil og forbedre sikkerhet, stabilitet og funksjonalitet i en frivillig, lukket beta for inviterte voksne. Hos oss har bare den behandlingsansvarlige tilgang. Vi deler ikke TestFlight-opplysninger med analyse-, markedsførings- eller forskningsleverandører. Vi sletter tilbakemeldinger i App Store Connect og eventuelle egne kopier senest 30 dager etter at saken er løst, og senest 30 dager etter at betaen avsluttes eller du ber om sletting der du har rett til det. Du kan avslutte testingen i TestFlight og slette betaappen, og du kan kontakte oss for å protestere mot vår behandling. Sletting hos oss endrer ikke Apples egen behandling. Apple opplyser at tilbakemeldinger beholdes i ett år, installasjonsopplysninger i to år, og at krasjlogger og bruksdata kan beholdes til feil er rettet. «Slett alle lokale data» i
+          For vår behandling er grunnlaget personvernforordningen artikkel 6 nr. 1 bokstav f: vår berettigede interesse i å finne feil og forbedre sikkerhet, stabilitet og funksjonalitet under frivillig betatesting med TestFlight. Hos oss har bare den behandlingsansvarlige tilgang. Vi deler ikke TestFlight-opplysninger med analyse-, markedsførings- eller forskningsleverandører. Vi sletter tilbakemeldinger i App Store Connect og eventuelle egne kopier senest 30 dager etter at saken er løst, og senest 30 dager etter at betaen avsluttes eller du ber om sletting der du har rett til det. Du kan avslutte testingen i TestFlight og slette betaappen, og du kan kontakte oss for å protestere mot vår behandling. Sletting hos oss endrer ikke Apples egen behandling. Apple opplyser at tilbakemeldinger beholdes i ett år, installasjonsopplysninger i to år, og at krasjlogger og bruksdata kan beholdes til feil er rettet. «Slett alle lokale data» i
           versjon 1.1, eller «Slett private varer og innstillinger» i 1.2, sletter ikke opplysninger
           som Apple behandler gjennom TestFlight. Du kan lese mer i
           <a href="https://www.apple.com/no/legal/privacy/data/no/test-flight/">Apples informasjon om
@@ -316,10 +314,17 @@
       </section>
 
       <section>
+        <h2>Frivillig deling av feilkoder</h2>
+        <p>
+          Ved et delingsproblem kan du velge å kopiere eller dele en kort rapport. Den kan vise byggnummer, operasjonstrinn, feiltype og pseudonyme kjennetegn som kan sammenlignes mellom forsøk. Invitasjonslenker, kontoadresser og vareinnhold inngår ikke. Du velger selv om du vil sende den videre, og hvem som skal motta den.
+        </p>
+      </section>
+
+      <section>
         <h2>Eksterne lenker og kontakt</h2>
         <p>
           Vareta inneholder brukerinitierte HTTPS-lenker til denne personvernerklæringen og til
-          offentlig veiledning hos Mattilsynet og, i den integrerte 1.2-betaen, Direktoratet for samfunnssikkerhet og
+          offentlig veiledning hos Mattilsynet og Direktoratet for samfunnssikkerhet og
           beredskap (DSB). Når du åpner en ekstern nettside, gjelder nettstedets
           egne personvernregler og tekniske logger.
         </p>
@@ -350,7 +355,7 @@
             <strong>Slett alle lokale data</strong>. Fra 1.2 heter det
             <strong>Slett private varer og innstillinger</strong>, med bekreftelsen
             <strong>Slett private data permanent</strong>. Det fjerner private varer, privat
-            historikk, Vareta-innstillinger og appens ventende eller leverte varsler på denne iPhonen.
+            historikk, lokale importmerker, private beredskapsopplysninger, Vareta-innstillinger og appens ventende eller leverte varsler på denne iPhonen.
             Husstandens iCloud-data, tilkoblingsopplysninger og uavklart deling beholdes.
           </li>
           <li>
