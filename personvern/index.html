@@ -11,7 +11,7 @@
     <main>
       <header>
         <h1>Personvernerklæring for Vareta</h1>
-        <p>Sist oppdatert: <time datetime="2026-11-21">21. november 2026</time></p>
+        <p>Sist oppdatert: <time datetime="2026-11-22">22. november 2026</time></p>
       </header>
 
       <section>
@@ -23,7 +23,8 @@
           lager. Kamerabilder lastes ikke opp.
         </p>
         <p>
-          I Vareta 1.2 kan du registrere varer manuelt, skanne en pakning eller lese en kvittering på iPhonen.
+          I Vareta kan du registrere varer manuelt eller skanne en pakning. Opplysningene her dekker
+          både versjon 1.2 og App Store-oppdateringen 1.2.1. Kvitteringsimporten i 1.2 er omtalt nedenfor.
           Du velger selv om du vil bruke produktregisteret Open Food Facts, tillate varsler eller dele et sted.
           Hver deltaker bruker sin egen iCloud-konto til deling. Privat bruk krever ingen Vareta-konto.
         </p>
@@ -129,9 +130,8 @@
           <strong>Eldre fellesdelinger kan omfatte flere steder.</strong> Eksisterende medlemmer
           kan fortsatt koble til disse etter tilgangskontroll og se stedene som allerede inngår
           i delingen. De blir ikke automatisk avgrenset til ett sted eller delt opp. Appen sender
-          eller godtar ikke nye invitasjoner til slike eldre delinger. Eieren kan velge å stoppe
-          hele den eldre delingen etter en egen bekreftelse. En eventuell oppdeling krever også
-          et uttrykkelig valg; tidligere medlemmer inviteres ikke automatisk til nye steder.
+          eller godtar ikke nye invitasjoner til slike eldre delinger. I 1.2.1 vises de tilknyttede stedene
+          med sine egne navn. Sletting eller uttreden fra ett enkelt sted krever en deling avgrenset til det stedet.
         </p>
         <p>
           Det som deles, kan være stedets navn og type, varenavn, kategori, oppbevaring, mengde,
@@ -182,11 +182,18 @@
           kopier kan ikke gjøres usett.
         </p>
         <p>
-          Når eieren velger å stoppe deling, ber Vareta Apple om å avslutte delingen uten å be
-          om sletting av eierens matvarer. Ved oppdeling av eldre deling ber appen heller ikke
-          om sletting av det opprinnelige lageret. En deltaker kan forlate delingen. Ved tilbakekalling får
-          frakoblede enheter ny tilgangsstatus når de igjen kan kontakte iCloud. Frakobling og sletting
-          av lokale private data er ikke fjernsletting av iCloud-lageret eller andres kopier.
+          Når eieren velger <strong>Stopp deling</strong>, ber Vareta Apple om å avslutte delingen og beholde innholdet hos eieren.
+          Fra 1.2.1 kan eieren av en avgrenset stedsdeling i stedet velge <strong>Slett sted for alle</strong>.
+          Da ber Vareta iCloud slette stedet med varer og historikk for alle medlemmene.
+          <strong>Forlat sted</strong> avslutter bare den aktuelle deltakerens tilgang. De andre beholder lageret.
+          En frakoblet enhet får bekreftet endret tilgang når den igjen kan kontakte iCloud.
+        </p>
+        <p>
+          <strong>Fjern lagret tilkobling</strong> rydder tilkoblingen og den lokale kopien på denne iPhonen.
+          Dette endrer ikke medlemskap eller innhold i iCloud. Ventende lokale endringer kan synkroniseres først eller
+          forkastes etter særskilt bekreftelse. Endringer som allerede er sendt, kan være lagret hos Apple.
+          Ved en eldre tilkobling til flere steder gjelder lokal fjerning alle stedene på den tilkoblingen.
+          Lokale tekniske identifikatorer og fullføringsstatus kan bli liggende for å hindre at en gammel operasjon gjenskaper stedet.
         </p>
         <p>
           Utvikleren får ikke generell tilgang til innholdet i andres private eller delte
@@ -214,20 +221,35 @@
       </section>
 
       <section>
-        <h2>Kvitteringer</h2>
+        <h2>Tidligere kvitteringsimport i versjon 1.2</h2>
         <p>
-          Når du velger et bilde eller en PDF fra Filer, leser Vareta teksten på iPhonen. En fil du har i skyen, kan først måtte lastes ned av filtilbyderen. Du ser over navn, mengde og sted og velger hvilke linjer du vil lagre. En vare uten kjent pakningsdato beholder ukjent holdbarhet.
+          I versjon 1.2 kunne du velge en kvittering fra Filer som bilde eller PDF. Filen ble lest på iPhonen.
+          En fil fra skyen kunne først bli lastet ned fra filtilbyderen. Bare valgte vareopplysninger ble lagret
+          etter din bekreftelse. På et delt sted kunne medlemmene se disse varene. Hele kvitteringen,
+          betalingslinjer og øvrige kjøp ble ikke sendt til delingen eller produktregisteret. Vareta arkiverte
+          verken bildet, PDF-en eller råteksten. Brukerens originalfil ble beholdt.
         </p>
         <p>
-          Etter bekreftelse beholder Vareta de valgte varene og små importmerker lokalt for å oppdage et nytt forsøk på samme import. Lagres en vare på et delt sted, kan medlemmene se valgte vareopplysninger der. Vareta sender verken hele kvitteringen, betalingslinjer eller de øvrige kjøpene til delingen eller produktregisteret. Appen arkiverer ikke bildet, PDF-en eller den rå kvitteringsteksten. Originalfilen blir der du har den.
+          App Store-utgaven av 1.2.1 kan ikke importere nye kvitteringer. Tidligere registrerte varer, mengder,
+          datoer, plassering og historikk beholdes ved oppgradering. Varer uten kjent holdbarhetsdato beholder ukjent dato.
+          Lokale importmerker for tidligere bekreftelser beholdes på enheten. De fjernes ved sletting av private
+          varer og innstillinger. Oppdateringen sender ingen nye kvitteringsopplysninger.
         </p>
       </section>
 
       <section>
         <h2>Valgfritt produktnavn fra produktkode</h2>
         <p>
-          «Finn produktnavn på nett» er av som standard. Hvis du slår det på, kan Vareta sende
-          produktkoden til Open Food Facts for å foreslå navn, merke og pakningsstørrelse.
+          I versjon 1.2 er «Finn produktnavn på nett» av frem til du selv slår det på i Innstillinger.
+          I App Store-utgaven av 1.2.1 spør pakkeskanneren første gang hvis det ikke er lagret et valg.
+          Velger du «Bruk automatisk produktoppslag», husker appen valget og kan slå opp en gyldig produktkode
+          hos Open Food Facts når du registrerer en vare. «Fortsett uten» lagrer et nei. Du kan også lukke
+          spørsmålet uten å velge. Et tidligere på- eller av-valg beholdes ved oppgradering.
+          Før du gir samtykke, sendes ingen nettoppslag. Appen går ikke gjennom det eksisterende lageret for å slå opp varer.
+        </p>
+        <p>
+          For å foreslå navn, merke og pakningsstørrelse sendes den normaliserte produktkoden.
+          Ved en GS1-kode sendes ikke pakningens batch, dato eller serienummer.
           Tjenesten mottar også forbindelsens IP-adresse, tidspunkt og tekniske
           forespørselsopplysninger, blant annet appnavn og versjon. Ved mislykkede oppslag kan tjenesten
           registrere produktkoden i forespørselen sammen med IP-adresse, svarstatus og tekniske opplysninger
@@ -240,8 +262,9 @@
         <p>
           For Varetas valgfrie overføring er grunnlaget ditt samtykke, jf. personvernforordningen
           artikkel 6 nr. 1 bokstav a. Du kan trekke det tilbake ved å slå funksjonen av i
-          Innstillinger og fortsette å registrere navn manuelt. Dette stopper nye oppslag og
-          sletter Varetas lokale oppslagsbuffer. Tidligere overføringer blir ikke trukket tilbake.
+          Innstillinger og fortsette å registrere navn manuelt. Dette stopper nye oppslag, avbryter
+          ventende forespørsler og sletter Varetas lokale oppslagsbuffer. Sene svar brukes ikke.
+          En forespørsel som allerede har nådd tjenesten kan ikke trekkes tilbake.
           Vareta har ingen egen server og mottar ikke Open Food Facts sine forespørselslogger.
         </p>
         <p>
@@ -349,6 +372,10 @@
           </li>
           <li>
             Uklare eller motstridende private historikkposter beholdes for kontroll og kan slettes manuelt.
+          </li>
+          <li>
+            Fra 1.2.1 fjerner «Slett sted» på et privat sted stedets egne varer, historikk, plasseringer og
+            beredskapsopplysninger. Varslene beregnes på nytt. Andre steder og lokale importmerker som kan gjelde flere steder beholdes.
           </li>
           <li>
             Du kan slette én privat vare permanent. I versjon 1.1 heter valget i Innstillinger
