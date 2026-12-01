@@ -11,20 +11,20 @@
     <main>
       <header>
         <h1>Personvernerklæring for Vareta</h1>
-        <p>Sist oppdatert: <time datetime="2026-11-22">22. november 2026</time></p>
+        <p>Sist oppdatert: <time datetime="2026-12-01">1. desember 2026</time></p>
       </header>
 
       <section>
         <h2>Kort fortalt</h2>
         <p>
           Vareta hjelper deg å holde oversikt over mat du vil huske å bruke. Privat matlager
-          fungerer uten konto og lagres lokalt på iPhone. Appen har ingen reklame, sporing,
+          fungerer uten en egen Vareta-konto og lagres på enheten. Du kan selv slå på privat lagersynk i iCloud. Deling og privat lagersynk krever en Apple-konto med iCloud. Appen har ingen reklame, sporing,
           analyseverktøy eller egen server. Private varer flyttes ikke automatisk til et delt
           lager. Kamerabilder lastes ikke opp.
         </p>
         <p>
           I Vareta kan du registrere varer manuelt eller skanne en pakning. Opplysningene her dekker
-          både versjon 1.2 og App Store-oppdateringen 1.2.1. Kvitteringsimporten i 1.2 er omtalt nedenfor.
+          også valgfri privat iCloud-synk fra versjon 1.2.2. Eldre versjoner med kvitteringsimport er omtalt nedenfor.
           Du velger selv om du vil bruke produktregisteret Open Food Facts, tillate varsler eller dele et sted.
           Hver deltaker bruker sin egen iCloud-konto til deling. Privat bruk krever ingen Vareta-konto.
         </p>
@@ -77,10 +77,9 @@
           <li>lokale innstillinger for påminnelser og personvern.</li>
         </ul>
         <p>
-          Opplysningene brukes bare for å vise matlageret, prioritere hva som bør følges opp, og lage
-          lokale påminnelser. Privat matlager og innstillinger ligger i appens beskyttede område
-          på enheten. Versjon 1.1 har ingen CloudKit-synkronisering. Valgfri deling fra 1.2 er
-          beskrevet nedenfor.
+          Opplysningene brukes til lageroversikten, oppfølging og lokale påminnelser. De lagres i appens
+          beskyttede område på enheten. Du kan også bruke iCloud for egne enheter eller dele bestemte
+          steder med andre. Versjon 1.1 lagrer bare på enheten. Stedsdeling er tilgjengelig fra versjon 1.2.
         </p>
         <p>
           Når deling brukes, lagres også valgt matlager, lokale stedikoner og et valg om
@@ -97,13 +96,11 @@
           I privat Beredskap kan du registrere antall personer lageret skal dekke,
           egne matmål, vannmengder, generelle kontrollpunkter for utstyr og planer, samt
           tidspunkt for gjennomgang. Dette lagres lokalt i appens beskyttede område og
-          brukes til beredskapsoversikten. Matvarer lenkes til de opprinnelige postene i
+          brukes til beredskapsoversikten. Ved privat lagersynk kan beredskapsopplysningene følge til dine egne enheter. Matvarer lenkes til de opprinnelige postene i
           Matlager; de kopieres ikke til et nytt matlager.
         </p>
         <p>
-          Tilleggsopplysningene om Beredskap er konfigurert til å holdes utenfor enhetens
-          sikkerhetskopi. Matvarene som brukes i oversikten, følger vanlig sikkerhetskopiering
-          for Matlager som beskrevet nedenfor.
+          Fra versjon 1.2.2 kan både de private beredskapsopplysningene og matvarene inngå i telefonens sikkerhetskopi hos Apple, avhengig av hvordan enheten sikkerhetskopieres.
           Å slå Beredskap av skjuler funksjonen uten å slette data. Slett private varer og
           innstillinger fjerner også den private beredskapsprofilen på denne iPhonen.
         </p>
@@ -113,6 +110,38 @@
           Aktivering av privat Beredskap aktiverer heller
           ikke systemvarsler eller nye nett-/delingsvalg. Ikke legg inn medisinnavn,
           diagnoser, bankopplysninger eller detaljert plassering av verdier.
+        </p>
+      </section>
+
+      <section>
+        <h2>Privat lager i iCloud og personlig standardsted</h2>
+        <p>
+          Fra versjon 1.2.2 kan du åpne Innstillinger, velge «iCloud og synkronisering»
+          og slå på «Privat lager i iCloud». Da kan Vareta synkronisere private steder og pakninger
+          gjennom Apples CloudKit i din egen iCloud-konto. Dette omfatter varenavn, mengde,
+          enhet, datomerking, oppbevaring, åpningsdato, historikk, eventuelle produktkoder og
+          notater. Også privat Beredskap og eventuelt valgte tidspunkt og frister for
+          påminnelser kan følge kontoen. Tidligere importerte varer behandles som andre varer.
+          Kvitteringsbilder, betalingsopplysninger og kamerabilder inngår ikke.
+        </p>
+        <p>
+          Slå på valget på hver enhet som skal bruke det private lageret, og bruk samme iCloud-konto.
+          «Sist fullført» viser tidspunktet for siste fullførte synkronisering på denne enheten. Ved telefonbytte kan den nye enheten hente det som tidligere er synkronisert til samme konto. Private data som aldri ble overført, må fortsatt finnes på en annen enhet eller i en sikkerhetskopi som inneholder dem.
+          Endringer kan vente ved avbrudd. De andre medlemmene i et delt sted får ingen tilgang
+          til det private lageret gjennom dette valget.
+        </p>
+        <p>
+          Slår du av privat lagersynk, beholdes innholdet som allerede finnes på enheten og i iCloud.
+          Mens synk er på, kan endringer og sletting av private pakninger eller steder følge til de
+          andre enhetene etter synkronisering. En slettet pakning kan etterlate en teknisk markør i
+          iCloud for å hindre at en eldre kopi legger den tilbake. Telefonens sikkerhetskopi hos Apple
+          er en egen funksjon.
+        </p>
+        <p>
+          Standardstedet er et personlig valg som kan følge iCloud-kontoen selv om privat lagersynk
+          er av. Ved oppstart kan Vareta hente dette valget og finne delinger du allerede eier eller
+          har godtatt. Det gir bare tilgang til steder der kontoen har de nødvendige rettighetene.
+          Andre medlemmers standardsted berøres ikke.
         </p>
       </section>
 
@@ -230,7 +259,7 @@
           verken bildet, PDF-en eller råteksten. Brukerens originalfil ble beholdt.
         </p>
         <p>
-          App Store-utgaven av 1.2.1 kan ikke importere nye kvitteringer. Tidligere registrerte varer, mengder,
+          Fra App Store-versjon 1.2.1 kan du ikke importere nye kvitteringer. Tidligere registrerte varer, mengder,
           datoer, plassering og historikk beholdes ved oppgradering. Varer uten kjent holdbarhetsdato beholder ukjent dato.
           Lokale importmerker for tidligere bekreftelser beholdes på enheten. De fjernes ved sletting av private
           varer og innstillinger. Oppdateringen sender ingen nye kvitteringsopplysninger.
@@ -241,11 +270,11 @@
         <h2>Valgfritt produktnavn fra produktkode</h2>
         <p>
           I versjon 1.2 er «Finn produktnavn på nett» av frem til du selv slår det på i Innstillinger.
-          I App Store-utgaven av 1.2.1 spør pakkeskanneren første gang hvis det ikke er lagret et valg.
+          Fra App Store-versjon 1.2.1 spør pakkeskanneren første gang hvis det ikke er lagret et valg.
           Velger du «Bruk automatisk produktoppslag», husker appen valget og kan slå opp en gyldig produktkode
           hos Open Food Facts når du registrerer en vare. «Fortsett uten» lagrer et nei. Du kan også lukke
           spørsmålet uten å velge. Et tidligere på- eller av-valg beholdes ved oppgradering.
-          Før du gir samtykke, sendes ingen nettoppslag. Appen går ikke gjennom det eksisterende lageret for å slå opp varer.
+          Før du gir samtykke, sendes ingen produktkoder til Open Food Facts. Appen går ikke gjennom det eksisterende lageret for å slå opp varer.
         </p>
         <p>
           For å foreslå navn, merke og pakningsstørrelse sendes den normaliserte produktkoden.
@@ -308,7 +337,7 @@
       </section>
 
       <section>
-        <h2>Apple-sikkerhetskopi</h2>
+        <h2>Enhetens sikkerhetskopi hos Apple</h2>
         <p>
           Det private matlageret kan inngå i iPhone-sikkerhetskopien du har valgt hos Apple, fordi det ligger i
           appens vanlige beskyttede område. Vareta har ikke tilgang til denne sikkerhetskopien og
@@ -378,12 +407,15 @@
             beredskapsopplysninger. Varslene beregnes på nytt. Andre steder og lokale importmerker som kan gjelde flere steder beholdes.
           </li>
           <li>
-            Du kan slette én privat vare permanent. I versjon 1.1 heter valget i Innstillinger
+            «Slett vare» fjerner den valgte pakningen uten å registrere forbruk eller svinn. Ved privat
+            lagersynk kan slettingen følge til egne enheter. I et delt lager gjelder slettingen for
+            medlemmene etter bekreftelse i iCloud. Øvrige pakninger og tidligere registrert bruk
+            og kasting på andre poster beholdes. I versjon 1.1 heter valget i Innstillinger
             <strong>Slett alle lokale data</strong>. Fra 1.2 heter det
-            <strong>Slett private varer og innstillinger</strong>, med bekreftelsen
-            <strong>Slett private data permanent</strong>. Det fjerner private varer, privat
+            <strong>Slett private varer og innstillinger</strong>, med en egen bekreftelse. Det fjerner private varer, privat
             historikk, lokale importmerker, private beredskapsopplysninger, Vareta-innstillinger og appens ventende eller leverte varsler på denne iPhonen.
-            Husstandens iCloud-data, tilkoblingsopplysninger og uavklart deling beholdes.
+            Fra 1.2.2 slås også privat lagersynk av på denne enheten. Eventuelle private iCloud-kopier,
+            husstandens iCloud-data, tilkoblingsopplysninger og uavklart deling beholdes.
           </li>
           <li>
             Når deling er aktivert, fjernes også lagret valg av matlager og lokale stedikoner ved sletting av private
